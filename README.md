@@ -16,7 +16,6 @@ Since it's built around my own needs, I may not merge pull requests, especially 
 
 - A Mac with Apple silicon, on macOS 13 or later
 - [OBS Studio](https://obsproject.com) 33.0.3, installed in `/Applications`
-- Xcode Command Line Tools (`xcode-select --install`), for `clang++`, `git` and `codesign`
 
 ## Set up OBS
 
@@ -27,7 +26,19 @@ For each mode, OBS needs both of these, named exactly like the mode:
 
 Names are case-sensitive.
 
+## Install
+
+```sh
+brew install fharper/tap/the-switcheroo
+```
+
+Restart OBS and open **Docks > The Switcheroo**. The dock opens floating; drag it wherever you want it.
+
+The buttons are `Tutorials` and `Shorts`. For other modes, build the plugin yourself (see [Change the modes](#change-the-modes)).
+
 ## Build
+
+Building needs the Xcode Command Line Tools (`xcode-select --install`), for `clang++`, `git` and `codesign`.
 
 ```sh
 git clone https://github.com/fharper/the-switcheroo.git
@@ -39,9 +50,7 @@ The first run downloads the headers the plugin compiles against into `vendor/`: 
 
 The result is `build/the-switcheroo.plugin`.
 
-## Install
-
-Quit OBS, then copy the plugin into your OBS plugins folder:
+To use your build, quit OBS, then copy the plugin into your OBS plugins folder:
 
 ```sh
 mkdir -p ~/Library/Application\ Support/obs-studio/plugins
