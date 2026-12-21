@@ -1,5 +1,7 @@
 # The Switcheroo
 
+![The Switcheroo card, with the plugin's dock and its Tutorials and Shorts buttons next to the OBS Scenes dock, Tutorials selected in both](media/social-preview.png)
+
 An OBS Studio dock with one button per recording mode. Clicking a button switches OBS to the profile and the scene that share the button's name, so changing from a tutorial setup to a vertical shorts setup is one click instead of two menus.
 
 The plugin ships with two modes, `Tutorials` and `Shorts`.
